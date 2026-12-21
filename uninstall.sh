@@ -10,6 +10,7 @@ echo "Removing helper scripts from /usr/local/bin/..."
 rm -f /usr/local/bin/node-status.sh
 rm -f /usr/local/bin/skywarn-replay.sh
 rm -f /usr/local/bin/skywarn-full.sh
+rm -f /usr/local/bin/local-weather.sh
 
 echo "Cleaning up temporary audio files..."
 rm -rf /tmp/asl-tts-* /tmp/skywarn_desc_*.ulaw
@@ -22,6 +23,7 @@ if [ -f "$CUSTOM_RPT" ]; then
     sed -i '/^860 = cop,24$/d' "$CUSTOM_RPT"
     sed -i '/^861 = cmd,\/usr\/local\/bin\/skywarn-full\.sh 1$/d' "$CUSTOM_RPT"
     sed -i '/^862 = cmd,\/usr\/local\/bin\/skywarn-full\.sh 2$/d' "$CUSTOM_RPT"
+    sed -i '/^87 = cmd,\/usr\/local\/bin\/local-weather\.sh$/d' "$CUSTOM_RPT"
 fi
 
 echo "Reloading Asterisk app_rpt..."
