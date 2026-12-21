@@ -20,8 +20,8 @@ All DTMF mappings are appended to `[functions](+)` inside `/etc/asterisk/custom/
 
 1. Download and run the interactive installer (it will prompt for your AllStar node number):
    ```bash
-   curl -sSL https://githubusercontent.com -o install.sh
-   chmod +x install.sh
+   git clone https://github.com/quasar-signals/asl3-skywarnplus-ondemand.git
+   cd asl3-skywarnplus-ondemand
    sudo ./install.sh
    ```
 2. *(Optional)* To include county names in the `*85` quick summary (`wx-tail.wav`), verify `/etc/skywarnplus-ng/config.yaml` has:
