@@ -35,6 +35,8 @@ All DTMF mappings are appended to `[functions](+)` inside `/etc/asterisk/custom/
    ```bash
    sudo systemctl restart skywarnplus-ng
    ```
+## Disclaimer
+These scripts are provided as-is for educational and amateur radio experimentation. Always back up your `/etc/asterisk/` configuration before making changes—use at your own risk.
 
 ## Credits
 * Built to pair with [SkywarnPlus-NG](https://github.com "hardenedpenguin/SkywarnPlus-NG GitHub") by `hardenedpenguin` and AllStarLink 3 (`asl3-tts`).
