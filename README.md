@@ -35,6 +35,14 @@ All DTMF mappings are appended to `[functions](+)` inside `/etc/asterisk/custom/
    ```bash
    sudo systemctl restart skywarnplus-ng
    ```
+## Uninstall
+To cleanly remove the scripts and DTMF mappings:
+```bash
+cd asl3-skywarnplus-ondemand
+sudo ./uninstall.sh
+```
+
+
 ## Disclaimer
 These scripts are provided as-is for educational and amateur radio experimentation. Always back up your `/etc/asterisk/` configuration before making changes—use at your own risk.
 
