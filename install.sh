@@ -200,7 +200,6 @@ else
 85 = cmd,/usr/local/bin/skywarn-replay.sh
 860 = cop,24
 861 = cmd,/usr/local/bin/skywarn-full.sh 1
-862 = cmd,/usr/local/bin/skywarn-full.sh 2
 87 = cmd,/usr/local/bin/local-weather.sh
 EOF
 fi
@@ -213,6 +212,5 @@ echo "Installation complete for node $NODE!"
 echo "  *79  - Node connection status (Ryan voice)"
 echo "  *85  - Quick weather alert summary + counties"
 echo "  *861 - Full NWS alert #1"
-echo "  *862 - Full NWS alert #2"
 echo "  *860 - Stop playback"
 echo "  *87  - Local NWS weather & forecast"
