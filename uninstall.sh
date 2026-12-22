@@ -22,7 +22,6 @@ if [ -f "$CUSTOM_RPT" ]; then
     sed -i '/^85 = cmd,\/usr\/local\/bin\/skywarn-replay\.sh$/d' "$CUSTOM_RPT"
     sed -i '/^860 = cop,24$/d' "$CUSTOM_RPT"
     sed -i '/^861 = cmd,\/usr\/local\/bin\/skywarn-full\.sh 1$/d' "$CUSTOM_RPT"
-    sed -i '/^862 = cmd,\/usr\/local\/bin\/skywarn-full\.sh 2$/d' "$CUSTOM_RPT"
     sed -i '/^87 = cmd,\/usr\/local\/bin\/local-weather\.sh$/d' "$CUSTOM_RPT"
 fi
 
